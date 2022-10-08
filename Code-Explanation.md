@@ -1,4 +1,3 @@
-# Code Explanation
 
 Request (`APIService`) ---Success--> Handle (`DataCrawler.updateDataWhenSuccess()`) -> Request (`APIService`)
 
