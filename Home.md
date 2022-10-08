@@ -8,19 +8,19 @@
 
 # Delegation Pattern In Python To Crawl Data With API
 
-- [Delegation Pattern In Python To Crawl Data With API](#delegation-pattern-in-python-to-crawl-data-with-api)
+- [Home](#delegation-pattern-in-python-to-crawl-data-with-api)
   - [The problem it solved](#the-problem-it-solved)
   - [Why these demos](#why-these-demos)
-  - [Knowledge Base](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Knowledge-Base)
-    - [Catch that API call](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Knowledge-Base#catch-that-api-call)
-    - [Delegation Pattern](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Knowledge-Base#delegation-pattern)
-  - [Code Explanation](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Code-Explanation)
-    - [Structure](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Code-Explanation#structure)
-  - [Application](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application)
-    - [Shopee](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#shopee)
-    - [Artstation](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#artstation)
-    - [Tinder](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#tinder)
-    - [Pexels](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#pexels)
+- [Knowledge Base](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Knowledge-Base)
+  - [Catch that API call](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Knowledge-Base#catch-that-api-call)
+  - [Delegation Pattern](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Knowledge-Base#delegation-pattern)
+- [Code Explanation](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Code-Explanation)
+  - [Structure](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Code-Explanation#structure)
+- [Application](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application)
+  - [Shopee](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#shopee)
+  - [Artstation](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#artstation)
+  - [Tinder](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#tinder)
+  - [Pexels](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/wiki/Application#pexels)
 
 ## The problem it solved
 
