@@ -1,6 +1,6 @@
 <p align="center">
   <br />
-    <a title="banner" href="#"><img width="600px" src="img/banner.png" alt="banner" /></a>
+    <a title="banner" href="#"><img width="600px" src="https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/img/banner.png" alt="banner" /></a>
   <br/>
 </p>
 
