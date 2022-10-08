@@ -1,8 +1,7 @@
-## Application
 
 :warning: **You should change the request headers (`self.headers`) on file `APIService.ipynb` to match yours.**
 
-### Shopee
+## Shopee
 
  :loudspeaker: **Up-to-date: 07/10/2022**
 
@@ -10,7 +9,7 @@
 
 Go to the Shopee [folder](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/tree/main/application/shopee).
 
-### Artstation
+## Artstation
 
 Go to the Artstation [folder](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/tree/main/application/artstation).
 
@@ -19,13 +18,13 @@ Go to the Artstation [folder](https://github.com/Al3927/Delegation-Pattern-In-Py
 - Check the API call
 - If you decide to use this code, make sure to check attribute `all_items` to not have any duplicate value, and limit it, because calling the method `crawlImage()` will take time.
 
-### Tinder
+## Tinder
 
 There are some scenarios you need the Tinder crawl tool. Mostly while you have thousands of matches on Tinder. A possible scenario is you would want to see more insight about yourself that you may not know before, such as which traits of people will attract you most.
 
 I will publish the code later 🤔
 
-### Pexels
+## Pexels
 
 Go to the Pexels [folder](https://github.com/Al3927/Delegation-Pattern-In-Python-To-Crawl-Data-With-API/tree/main/application/Pexels).
 
